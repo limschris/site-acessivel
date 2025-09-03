@@ -2,9 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
 
 :root {
-    --laranja-claro: #FF862A;
+    --laranja-claro: #285F4;
     --alto-contraste-fundo: #000000;
-    --alto-contraste-texto: #ffffff;
+    --alto-contraste-texto: #285F4;
     --alto-contraste-link: #ffd700;
 }
 
@@ -74,7 +74,7 @@ section {
 }
 
 
-#tropicalia {
+#AAAAAAAA {
     position: relative;
     padding-top: 5rem;
     margin-top: 3rem;
