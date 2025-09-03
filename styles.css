@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
 
 :root {
-    --laranja-claro: #FF862A;
+    --laranja-claro: #000000;
     --alto-contraste-fundo: #000000;
     --alto-contraste-texto: #ffffff;
     --alto-contraste-link: #ffd700;
@@ -24,7 +24,7 @@ section {
 
 
 .nav-link {
-    color: #CB6D43;
+    color: #000000;
     font-weight: 600;
 }
 
@@ -74,14 +74,14 @@ section {
 }
 
 
-#tropicalia {
+#aaaaa {
     position: relative;
     padding-top: 5rem;
     margin-top: 3rem;
     margin-bottom: 3rem;
     background: url('img/flor.png') top right no-repeat,
         url('img/flor-esquerda.png') bottom left no-repeat;
-    background-size: 180px 180px;
+    background-size: 150px 110px;
     /* Ajuste o tamanho conforme necessário */
 }
 
@@ -103,7 +103,7 @@ h2 {
 }
 
 #galeria {
-    background-color: #FAF4F4;
+    background-color: #000000;
 
 }
 
@@ -188,11 +188,11 @@ h2 {
     color: var(--alto-contraste-fundo)
 }
 
-.alto-contraste #PROFESSOR ANTONIO {
+.alto-contraste #aaaaaaaa {
     background: none;
 }
 
-.alto-contraste #galeria {
+.alto-contraste #aaaaaa {
     background-color: var(--alto-contraste-fundo);
 }
 .alto-contraste .fundo-galeria {
